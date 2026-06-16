@@ -1,0 +1,10 @@
+fruits = ["apple", "Mango" , "Orange","Pineapple","Grapes"]
+print(fruits[2])
+fruits.append("Banana")
+print(fruits)
+fruits.insert(1,"Kiwi")
+print(fruits)
+fruits.pop(0)
+print(fruits)
+fruits.remove("Mango")
+print(fruits)
